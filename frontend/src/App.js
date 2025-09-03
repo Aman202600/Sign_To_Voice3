@@ -4,7 +4,7 @@ import axios from "axios";
 import AuthWrapper from "./components/AuthWrapper";
 import "./App.css";
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://sign-to-voice3.onrender.com';
 
 const App = () => {
   const webcamRef = useRef(null);

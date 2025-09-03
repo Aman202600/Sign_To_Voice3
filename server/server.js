@@ -13,7 +13,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB Connection
-mongoose.connect('mongodb://localhost:27017/sign-to-voice', {
+mongoose.connect('mongodb+srv://amanmishra1632003_db_user:rdnfyZhn3m0TwBCQ@sign-to-voice3.kny0xtl.mongodb.net/?retryWrites=true&w=majority&appName=sign-to-voice3', {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 })

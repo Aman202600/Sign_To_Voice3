@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import axios from 'axios';
 import './Auth.css';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://sign-to-voice3.onrender.com';
 
 const Auth = ({ onAuthSuccess, isSignIn = false }) => {
   const [formData, setFormData] = useState({
